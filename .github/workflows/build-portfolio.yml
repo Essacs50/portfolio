@@ -1,0 +1,42 @@
+name: Build portfolio page
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-portfolio
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Rebuild index.html from projects.json
+        run: node scripts/build.mjs
+
+      - name: Commit the rebuilt page
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "index.html already matches projects.json, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Rebuild portfolio page from projects.json"
+          git pull --rebase origin main
+          git push
