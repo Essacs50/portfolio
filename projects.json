@@ -10,82 +10,30 @@
       "label": "Computer vision · Deep learning",
       "title": "AI Car Crash Analyst",
       "description": "A web app that reads a photo of a damaged car and marks every damaged region with its damage type. I led the four-person team, ran the training and evaluation myself, and shipped the model to a live browser app.",
-      "tags": [
-        "YOLO11s",
-        "PyTorch",
-        "Object detection"
-      ],
+      "tags": ["YOLO11s", "PyTorch", "Object detection"],
       "links": [
-        {
-          "text": "Try the live app",
-          "url": "https://essacs50-car-crash-analyst.static.hf.space/",
-          "primary": true
-        },
-        {
-          "text": "Code on GitHub",
-          "url": "https://github.com/Essacs50/car-crash-analyst"
-        }
+        { "text": "Try the live app", "url": "https://essacs50-car-crash-analyst.static.hf.space/", "primary": true },
+        { "text": "Code on GitHub", "url": "https://github.com/Essacs50/car-crash-analyst" }
       ],
       "metrics": [
-        {
-          "value": "13,680",
-          "label": "training images"
-        },
-        {
-          "value": "4",
-          "label": "person team, led by me"
-        },
-        {
-          "value": "7",
-          "label": "damage classes",
-          "detail": "broken lamp · missing part · dent · torn · puncture · scratch · broken glass"
-        }
+        { "value": "13,680", "label": "training images" },
+        { "value": "4", "label": "person team, led by me" },
+        { "value": "7", "label": "damage classes", "detail": "broken lamp · missing part · dent · torn · puncture · scratch · broken glass" }
       ]
     },
     {
       "label": "Machine learning · Time series",
       "title": "Motion Intelligence",
       "description": "Recognising what a person is doing from their phone's motion sensors. I work with the UCI HAR dataset: 561 features per 2.5-second window, six activities, and a subject split so nobody in the test set was seen in training.",
-      "tags": [
-        "scikit-learn",
-        "KNN",
-        "SVM",
-        "K-means",
-        "GridSearchCV",
-        "Streamlit"
-      ],
-      "facts": [
-        "7,352 training windows · 21 subjects",
-        "2,947 test windows · 9 held-out subjects"
-      ],
+      "tags": ["scikit-learn", "KNN", "SVM", "K-means", "GridSearchCV", "Streamlit"],
+      "facts": ["7,352 training windows · 21 subjects", "2,947 test windows · 9 held-out subjects"],
       "status": "In progress · final scores not in yet"
     },
     {
       "label": "Automation · Applied AI",
       "title": "Automated video channels",
       "description": "I run two YouTube channels on a daily production pipeline I built: the script is generated, narrated with a synthetic voice, edited and uploaded without me touching it. It keeps a publishing schedule running on its own.",
-      "tags": [
-        "Python",
-        "Text to speech",
-        "Video automation",
-        "Two channels"
-      ]
-    },
-    {
-      "label": "Test · Pipeline check",
-      "title": "TEST ENTRY - delete me",
-      "description": "Throwaway card used to prove the build pipeline runs on push.",
-      "tags": [
-        "test",
-        "pipeline"
-      ],
-      "links": [
-        {
-          "text": "Example",
-          "url": "https://example.com/"
-        }
-      ],
-      "status": "Temporary"
+      "tags": ["Python", "Text to speech", "Video automation", "Two channels"]
     }
   ]
 }
