@@ -2,7 +2,7 @@
   "heading": {
     "kicker": "Selected work",
     "title": "Projects I have built and run",
-    "intro": "Three things I have built and run: a computer vision detector with a live demo, a human activity recognition system for a university project, and an automated video pipeline that publishes every day."
+    "intro": "A computer vision detector with a live demo, a human activity recognition system from my pattern recognition course, the facade generator on my graduation project, and the video pipeline that publishes every day."
   },
   "projects": [
     {
@@ -27,7 +27,15 @@
       "description": "Recognising what a person is doing from their phone's motion sensors. I work with the UCI HAR dataset: 561 features per 2.5-second window, six activities, and a subject split so nobody in the test set was seen in training.",
       "tags": ["scikit-learn", "KNN", "SVM", "K-means", "GridSearchCV", "Streamlit"],
       "facts": ["7,352 training windows · 21 subjects", "2,947 test windows · 9 held-out subjects"],
-      "status": "In progress · final scores not in yet"
+      "status": "SVM and KNN trained and compared on held-out subjects"
+    },
+    {
+      "label": "Generative AI · Graduation project",
+      "title": "Senmar: building facades from a plot",
+      "description": "My graduation project with team Fsociety: a platform that turns plot dimensions and room choices into floor plans and building facades, then estimates build cost. I am on the AI and OpenCV sub-team, on the facade generator: a plain outline of a building goes in, a rendered elevation in the chosen style comes out.",
+      "tags": ["SDXL", "ControlNet", "Diffusers", "PyTorch", "OpenCV"],
+      "facts": ["Pretrained SDXL with ControlNet", "Facade images generated on a Colab T4"],
+      "status": "Team project · in progress"
     },
     {
       "label": "Automation · Applied AI",
